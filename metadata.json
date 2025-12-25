@@ -1,0 +1,7 @@
+{
+  "name": "Short.gy - Smart Link Shortener",
+  "description": "An Android-styled link shortening application powered by Gemini AI for smart alias suggestions and link summarization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
